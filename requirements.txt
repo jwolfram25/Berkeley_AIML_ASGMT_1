@@ -1,0 +1,5 @@
+# packages required for this project
+numpy
+matplotlib
+pandas
+seaborn
